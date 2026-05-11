@@ -1,0 +1,41 @@
+{
+  "target": "purchased",
+  "columns": [
+    "age",
+    "salary",
+    "experience",
+    "gender",
+    "city",
+    "education",
+    "job_type"
+  ],
+  "numeric_columns": [
+    "age",
+    "salary",
+    "experience"
+  ],
+  "categorical_columns": [
+    "gender",
+    "city",
+    "education",
+    "job_type"
+  ],
+  "model_name": "Random Forest",
+  "params": {
+    "n_estimators": 290,
+    "max_depth": 10,
+    "class_weight": true
+  },
+  "classes": [
+    "0",
+    "1"
+  ],
+  "cleaning_enabled": true,
+  "scaler": "StandardScaler",
+  "smote": "Not used",
+  "target_encoding": {
+    "0": 0,
+    "1": 1
+  },
+  "generated_feature_count": 16
+}
